@@ -1,5 +1,6 @@
-# Changelog
+# Changelog — SigmaOS-popsicle
 
-## Unreleased
+## Unreleased (Rolling)
 
-- Initial component scaffold and rolling-release maintenance.
+- Implemented `sigmaos_popsicle_lib` and `sigmaos-popsicle` CLI for multi-target SHA-256 verified image flashing with `--dry-run`/`--apply`/`--json`.
+- Added 2 deterministic AAA integration tests in `tests/integration_test.rs`.

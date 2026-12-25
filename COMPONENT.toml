@@ -1,17 +1,17 @@
 [component]
 name = "SigmaOS-popsicle"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "SigmaOS multi-drive parallel USB image flasher with SHA-256 verification"
 upstream = []
 
 [contract]
-provides = ["popsicle","usb-flasher" "multi-drive-flash"]
+provides = ["popsicle", "usb-flasher", "multi-drive-flash"]
 depends_on = ["SigmaOS-live-build"]
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Implemented"
+test_evidence = "cargo test --offline (2 AAA integration tests: multi-target SHA-256 verified dry-run/apply flashing, checksum mismatch & traversal guards)"
+next_milestone = "Add udev removable-drive discovery and GTK4 multi-progress UI"
