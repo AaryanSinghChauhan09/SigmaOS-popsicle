@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-popsicle"
+tier = 2
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "SigmaOS multi-drive parallel USB image flasher with SHA-256 verification"
+upstream = []
+
+[contract]
+provides = ["popsicle","usb-flasher" "multi-drive-flash"]
+depends_on = ["SigmaOS-live-build"]
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
