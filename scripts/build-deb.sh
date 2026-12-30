@@ -74,8 +74,8 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: SigmaOS multi-drive parallel USB image flasher (SigmaOS-popsicle).
- SigmaOS multi-drive parallel USB image flasher (SigmaOS-popsicle).
+Description: parallel USB image flasher with SHA-256 verification
+ SigmaOS multi-drive parallel USB image flasher with SHA-256 verification
 CTL
 
 mkdir -p "$OUT"
