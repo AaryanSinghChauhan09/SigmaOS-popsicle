@@ -8,18 +8,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-popsicle
 - **Description:** SigmaOS multi-drive parallel USB image flasher with SHA-256 verification
-- **Implementation:** Rust — 3 source file(s), ~396 LOC
+- **Implementation:** Rust — 3 source file(s), ~396 LOC + 2 shell script(s), ~181 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: scaffold SigmaOS-popsicle component (2026-12-25)
-- **Working tree:** 12 uncommitted change(s)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-popsicle.git
 - **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Registry:** declared in COMPONENTS.toml
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** popsicle, usb-flasher, multi-drive-flash
 - **Depends on:** SigmaOS-live-build
 
