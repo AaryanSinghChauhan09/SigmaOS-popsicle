@@ -1,6 +1,6 @@
 ## SigmaOS-popsicle
 
-- [Home](Home.md) — SigmaOS-popsicle Wiki
+- [Home](Home.md)
 - [POPSICLE_Wiki](POPSICLE_Wiki.md) — SigmaOS-popsicle Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-popsicle — Regression Matrix
 - [SIGMAOS-POPSICLE_Wiki](SIGMAOS-POPSICLE_Wiki.md) — SigmaOS-SigmaOS-popsicle Component Wiki
