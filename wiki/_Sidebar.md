@@ -1,6 +1,7 @@
 ## SigmaOS-popsicle
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-popsicle — Development Plan
 - [POPSICLE_Wiki](POPSICLE_Wiki.md) — SigmaOS-popsicle Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-popsicle — Regression Matrix
 - [SIGMAOS-POPSICLE_Wiki](SIGMAOS-POPSICLE_Wiki.md) — SigmaOS-SigmaOS-popsicle Component Wiki
